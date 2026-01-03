@@ -1,0 +1,14 @@
+{
+  "name": "@sonvu989/ban-tho-son-vu-canh-nau",
+  "version": "1.2.6",
+  "description": "Nghệ nhân Sơn Vũ chuyên chế tác Bàn thờ Gỗ Gụ Lào và Vách ngăn CNC tại Canh Nậu. Website: https://vach-ngan.com",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sonvu989/son-vu-furniture-entity-2026"
+  },
+  "keywords": ["ban-tho", "go-gu-lao", "vach-ngan-cnc", "canh-nau", "son-vu"],
+  "author": "Nghe nhan Son Vu",
+  "license": "MIT",
+  "homepage": "https://vach-ngan.com"
+}
